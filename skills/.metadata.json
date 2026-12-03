@@ -4,7 +4,7 @@
     "skillshare": {
       "source": "github.com/runkids/skillshare/skills/skillshare",
       "type": "github-subdir",
-      "installed_at": "2026-12-03T10:03:18.25512318Z",
+      "installed_at": "2026-12-03T14:55:04.296607+01:00",
       "repo_url": "https://github.com/runkids/skillshare.git",
       "subdir": "skills/skillshare",
       "version": "cc7896c",
