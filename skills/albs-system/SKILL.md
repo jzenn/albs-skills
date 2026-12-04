@@ -43,5 +43,6 @@ description: >-
 
 ## JUPITER
 
+- JUPITER is read-only for agents: never write there. Load the `jupiter` skill before any work on it.
 - Read the "Jupiter Guide" in Google Drive (through the Atlas MCP) and use it as context.
 - Docs: https://apps.fz-juelich.de/jsc/hps/jupiter/
